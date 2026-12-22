@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1" />
-    <title>OralPilot Privacy Policy</title>
+    <title>Saidly Privacy Policy</title>
     <style>
       :root { --fg:#0b0f14; --muted:#556070; --bg:#ffffff; --card:#f4f6f8; --link:#0a58ca; --hr:#e6e9ee; }
       body { margin:0; font-family: -apple-system, system-ui, Segoe UI, Roboto, Helvetica, Arial, sans-serif; background:var(--bg); color:var(--fg); }
@@ -20,34 +20,45 @@
   </head>
   <body>
     <div class="wrap">
+      <p class="small"><a href="#fr">Français</a></p>
+      <section lang="en">
       <h1>Privacy Policy</h1>
-      <p class="small">Last updated: 2026-02-15</p>
+      <p class="small">Last updated: 2026-12-22. Saidly (formerly OralPilot).</p>
 
-      <div class="card">
-        <p><strong>Core promise:</strong> OralPilot processes your <strong>audio locally on your iPhone</strong>. When online coaching is enabled, OralPilot may send <strong>text only</strong> to a remote service to generate suggestions.</p>
-      </div>
-
-      <h2>What OralPilot processes</h2>
-      <ul>
-        <li><strong>Microphone audio:</strong> used for on-device speech recognition. Audio is not uploaded by default.</li>
-        <li><strong>Transcript text:</strong> stored locally on your device to let you review sessions offline.</li>
-        <li><strong>Optional online coaching text:</strong> if you enable it, OralPilot may send recent transcript text to generate live coaching cards.</li>
-      </ul>
-
-      <h2>On-device speech recognition</h2>
-      <p>OralPilot uses Apple's Speech framework with <strong>on-device recognition only</strong> when available for your language. If on-device recognition is not available, OralPilot falls back to text-only input.</p>
-
-      <h2>Online coaching (optional)</h2>
-      <p>If online coaching is enabled and configured, OralPilot sends <strong>text only</strong> (no audio) to produce a response. You can enable a “prudent mode” that avoids automatic sending.</p>
-
-      <h2>Data storage</h2>
-      <p>Sessions, graphs, and transcripts are stored <strong>locally</strong> on your device. You can delete sessions from inside the app.</p>
-
+      <div class="card"><p><strong>In short:</strong> Saidly never records your voice. Nothing you say is sent to us unless you accept online nudges and tap “Nudge me”; only text is sent, never audio.</p></div>
+      <h2>Microphone and speech recognition</h2>
+      <p>The microphone is used only during a session you start. Speech is transcribed on your device when your device and language allow it; otherwise it is transcribed by Apple’s speech recognition servers, under Apple’s privacy policy, and the app tells you on screen. Saidly keeps no audio.</p>
+      <h2>What stays on your device</h2>
+      <p>Your sessions, points, transcripts and recaps are stored on your device. You can delete them in the app. Calendar reminders (optional) read your calendar on the device; nothing from it is sent.</p>
+      <h2>Online nudges (optional, asks for your consent)</h2>
+      <p>Before the first use, the app asks for your consent. If you accept, each time you tap “Nudge me” it sends: the text of the latest transcribed sentences of the session (up to 12), a random installation ID, the type of exchange, the languages and your plan (Free or Pro). The text is not masked: it can contain names or figures, and the words of other people present. Tell them before you use it.</p>
+      <p>It goes to our service (hosted by Cloudflare), which passes it to Google’s Gemini AI to write a short suggestion. Audio is never sent. Our service uses the installation ID and your IP address for a short time to limit abuse, keeps a daily counter, and caches the returned suggestion for a short time. It does not otherwise store the text you send. Cloudflare and Google process it under their own terms.</p>
+      <p>If you do not accept, suggestions are written on your device and nothing is sent. You can withdraw consent at any time in Settings &gt; Privacy. Free plan: 3 nudges a week. Online nudges: 40 a day at most.</p>
       <h2>Purchases</h2>
-      <p>Subscriptions are handled by Apple (StoreKit). OralPilot receives entitlement status (Free/Pro) from Apple but does not receive your full payment details.</p>
-
+      <p>Subscriptions are handled by Apple. Saidly receives your subscription status, not your payment details.</p>
       <h2>Contact</h2>
-      <p>If you have questions: <a href="mailto:asupriifg@gmail.com">asupriifg@gmail.com</a></p>
+      <p>Questions or deletion requests: <a href="mailto:asupriifg@gmail.com">asupriifg@gmail.com</a></p>
+      </section>
+      <hr />
+      <a id="fr"></a>
+      <section lang="fr">
+      <h1>Politique de confidentialité</h1>
+      <p class="small">Mise à jour : 22 décembre 2026. Saidly (anciennement OralPilot).</p>
+
+      <div class="card"><p><strong>En bref :</strong> Saidly n’enregistre jamais votre voix. Rien de ce que vous dites ne nous est envoyé sans que vous ayez accepté les relances en ligne et touché « Relancer » ; seul du texte part, jamais le son.</p></div>
+      <h2>Micro et reconnaissance vocale</h2>
+      <p>Le micro ne sert que pendant une séance que vous lancez. La parole est transcrite sur votre appareil quand l’appareil et la langue le permettent ; sinon par les serveurs de reconnaissance vocale d’Apple, selon la politique d’Apple, et l’application l’indique à l’écran. Saidly ne garde aucun son.</p>
+      <h2>Ce qui reste sur votre appareil</h2>
+      <p>Vos séances, points, transcriptions et comptes rendus restent sur votre appareil. Vous pouvez les supprimer dans l’application. Les rappels (facultatifs) lisent votre agenda sur l’appareil ; rien n’en est envoyé.</p>
+      <h2>Relances en ligne (facultatives, avec votre accord)</h2>
+      <p>Avant la première utilisation, l’application demande votre accord. Si vous acceptez, chaque fois que vous touchez « Relancer » elle envoie : le texte des dernières phrases transcrites de la séance (12 au plus), un identifiant d’installation aléatoire, le type d’échange, les langues et votre formule (Gratuit ou Pro). Le texte n’est pas masqué : il peut contenir des noms, des chiffres et les paroles des personnes présentes. Prévenez-les avant de l’utiliser.</p>
+      <p>Il est envoyé à notre service (hébergé chez Cloudflare), qui le transmet à l’IA Gemini de Google pour rédiger une courte suggestion. Le son n’est jamais envoyé. Notre service utilise brièvement l’identifiant d’installation et votre adresse IP pour limiter les abus, tient un compteur quotidien et garde peu de temps en cache la suggestion renvoyée. Il ne conserve pas autrement le texte envoyé. Cloudflare et Google le traitent selon leurs propres conditions.</p>
+      <p>Si vous n’acceptez pas, les suggestions sont rédigées sur votre appareil et rien n’est envoyé. Vous pouvez retirer l’accord à tout moment dans Réglages &gt; Confidentialité. Gratuit : 3 relances par semaine. Relances en ligne : 40 par jour au maximum.</p>
+      <h2>Achats</h2>
+      <p>Les abonnements sont gérés par Apple. Saidly reçoit l’état de votre abonnement, pas vos données de paiement.</p>
+      <h2>Contact</h2>
+      <p>Questions ou demandes de suppression : <a href="mailto:asupriifg@gmail.com">asupriifg@gmail.com</a></p>
+      </section>
 
       <hr />
       <p class="small"><a href="./index.html">Back to Legal</a></p>
